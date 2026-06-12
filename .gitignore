@@ -1,0 +1,8 @@
+.venv/
+build/
+dist/*
+!dist/
+!dist/MKY Passport Photo Cropper Eye Centered.exe
+*.spec
+__pycache__/
+*.pyc
